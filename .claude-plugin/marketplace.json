@@ -1,0 +1,16 @@
+{
+  "name": "palabring",
+  "description": "Palabring for Claude Code: add words to your vocabulary and review them as flashcards.",
+  "owner": {
+    "name": "Palabring",
+    "email": "contact@palabring.app",
+    "url": "https://www.palabring.app"
+  },
+  "plugins": [
+    {
+      "name": "palabring",
+      "source": "./",
+      "description": "Add words to your Palabring vocabulary and review them as flashcards with spaced repetition."
+    }
+  ]
+}

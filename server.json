@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.palabring/palabring",
+  "title": "Palabring",
+  "description": "Add words to your Palabring vocabulary and review them as flashcards with spaced repetition.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.palabring.app/mcp",
+  "repository": {
+    "url": "https://github.com/KELiON/palabring-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.palabring.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.palabring.app/mcp"
+    }
+  ]
+}

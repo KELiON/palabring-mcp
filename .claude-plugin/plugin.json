@@ -1,0 +1,19 @@
+{
+  "name": "palabring",
+  "displayName": "Palabring",
+  "description": "Add words to your Palabring vocabulary and review them as flashcards with spaced repetition.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Palabring",
+    "email": "contact@palabring.app",
+    "url": "https://www.palabring.app"
+  },
+  "homepage": "https://www.palabring.app/mcp",
+  "repository": "https://github.com/KELiON/palabring-mcp",
+  "license": "MIT",
+  "keywords": ["vocabulary", "language-learning", "flashcards", "spaced-repetition", "anki", "mcp"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://www.palabring.app/mcp",
+  "supportUrl": "https://www.palabring.app/contact",
+  "privacyPolicyUrl": "https://www.palabring.app/privacy"
+}

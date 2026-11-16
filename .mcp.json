@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "palabring": {
+      "type": "http",
+      "url": "https://api.palabring.app/mcp"
+    }
+  }
+}
