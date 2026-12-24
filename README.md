@@ -9,7 +9,7 @@
 ## What your assistant can do
 
 - See your language pairs
-- Add words with translations, many at once
+- Add words with translations, many at once, each with an example sentence from your chat
 - List and search your words
 - Remove a word (the assistant asks you first)
 - Run a flashcard review of the words that are due, one word at a time, and grade each answer (again, hard, good, easy) so the next review is scheduled the same way as in the app
@@ -73,7 +73,7 @@ code --add-mcp '{"name":"palabring","type":"http","url":"https://api.palabring.a
 
 - An assistant gets access only after you sign in and choose Allow, and only to the account you signed in with.
 - It can read your language pairs, words, translations, review progress and stats, and it can add and remove words and record reviews.
-- Palabring doesn't see your conversation with the assistant, only the requests the assistant sends to Palabring.
+- Palabring doesn't see your conversation with the assistant, only the requests the assistant sends to Palabring. A request to add a word can include one sentence from the chat as its example.
 - Disconnect an assistant in its settings at any time. To revoke every connection or delete your data, email contact@palabring.app.
 
 Full policy: https://www.palabring.app/privacy#ai-assistants
